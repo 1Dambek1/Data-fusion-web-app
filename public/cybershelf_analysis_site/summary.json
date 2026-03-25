@@ -1,0 +1,17 @@
+{
+  "train_shape": [
+    750000,
+    401
+  ],
+  "test_shape": [
+    250000,
+    360
+  ],
+  "n_targets": 41,
+  "n_cat_cols": 67,
+  "n_num_cols": 260,
+  "n_row_cols": 8,
+  "n_pca_cols": 10,
+  "n_cluster_cols": 2,
+  "main_cluster_col": "cluster_4"
+}

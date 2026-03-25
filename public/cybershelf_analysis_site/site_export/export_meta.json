@@ -1,0 +1,50 @@
+{
+  "main_cluster_col": "cluster_4",
+  "grid_size": 0.16,
+  "percentile_filter": [
+    0.5,
+    99.5
+  ],
+  "train_site_rows_after_filter": 118048,
+  "test_site_rows_after_filter": 78603,
+  "only_target": null,
+  "top_targets_used_for_importance": [
+    "target_10_1",
+    "target_9_6",
+    "target_8_1",
+    "target_3_1",
+    "target_3_2",
+    "target_9_7",
+    "target_7_1",
+    "target_9_2"
+  ],
+  "top_features_used_for_distributions": [
+    "num_feature_2064",
+    "pca_1",
+    "num_feature_36",
+    "num_feature_367",
+    "num_feature_2350",
+    "num_feature_524",
+    "num_feature_2220",
+    "row_num_missing_cnt",
+    "num_feature_1179",
+    "row_num_missing_ratio",
+    "num_feature_348",
+    "num_feature_512"
+  ],
+  "files": [
+    "clients_map.csv",
+    "clients_map_compressed.csv",
+    "target_map_raw.csv",
+    "target_map_compressed.csv",
+    "cluster_summary.csv",
+    "cluster_target_rates_export.csv",
+    "feature_summary_cards.csv",
+    "target_summary_cards.csv",
+    "cluster_summary_cards.csv",
+    "numeric_distribution_by_class_long.csv",
+    "numeric_distribution_by_cluster_long.csv",
+    "target_cluster_cards.csv",
+    "top_feature_pairs.csv"
+  ]
+}
